@@ -10,7 +10,7 @@ public static void main(String[] args)
 
   int sum;
   sum = a+b;
-  System.out.println("sum of "+ a +" & "+b+" = "+sum
+  System.out.println("sum of "+ a +" & "+b+"  = "+sum
   );
 }
   
